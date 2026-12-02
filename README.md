@@ -94,4 +94,4 @@ Go uses only its standard library. Frontend packages are pinned in a lockfile. S
 
 ## License
 
-License selection is pending maintainer approval. Apache-2.0 is the candidate from product planning; this repository does not yet grant an open-source license. Do not treat public visibility as permission to redistribute. Choosing a license is a public-release blocker.
+AgentOS is distributed under the [MIT License](LICENSE). Third-party dependencies remain subject to their own licenses.
